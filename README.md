@@ -62,7 +62,7 @@ $ python hiking2.py large_map.txt
 Then test your program from the exercise folder with:
 
 ```bash
-python test_hiking2.py
+python check_hiking2.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).
